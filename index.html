@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cadastro de pessoas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Cadastro de pessoas</h1>
+<form id="cadastroForm" class="form js-form">
+    <label for="name">
+        Nome
+        <input class="form-field js-field" id="name" minlength="3" maxlength="120" name="name" required type="text"> 
+    </label>
+    <label for="birth-date">
+        Data de Nascimento
+        <input class="form-field js-field" id="birth-date" name="birth-date" required type="date">
+    </label>
+    <button type="submit">Salvar</button>
+    <div class = "form-messages js-messages"></div>
+    
+</form>
+
+<section class="list">
+    <h2>Lista de cadastros</h2>
+    <table class="table js-table" aria-label="Lista de cadastros">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Data de Nascimento</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody class="js-list-body"></tbody>
+    </table>
+</section>
+
+<script src="listagem.js"></script>
+<script src="cadastro.js"></script>
+</body>
+</html>
